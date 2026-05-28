@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Messages+",
+    "slug": "messages-plus",
+    "scheme": "messagesplus",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": true },
+    "android": {
+      "package": "com.messagesplus.app",
+      "adaptiveIcon": { "backgroundColor": "#0A0A0A" },
+      "edgeToEdgeEnabled": true
+    },
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
